@@ -1,0 +1,50 @@
+# Unreal Engine folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/*
+
+# Do not ignore Config/
+# Do not ignore Content/
+
+# Visual Studio files
+.vscode/
+.vs/
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.cache
+*.pdb
+*.obj
+
+# macOS XCode files
+*.xcodeproj
+*.xcworkspace
+
+# Backup and autosave files
+*.tmp
+*.temp
+*.log
+*.tlog
+*.old
+*.backup
+*.autosave
+
+# Ignore local build output
+*.dll
+*.pdb
+*.lib
+*.app
+*.dylib
+
+# Ignore generated plugins
+Plugins/*/Intermediate/
+Plugins/*/Saved/
+
+# Ignore Derived Data Cache
+DerivedDataCache/
